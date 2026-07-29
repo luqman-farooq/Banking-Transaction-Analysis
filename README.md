@@ -1,5 +1,6 @@
 # 🏦 Banking Transaction Analysis
 <img width="508" height="244" alt="image" src="https://github.com/user-attachments/assets/b780cfa1-63f1-4e2c-be39-f6277338e949" />
+
 ## 📊 Dashboard Features
 
 The dashboard provides the following insights:
